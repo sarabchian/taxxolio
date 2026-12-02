@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sarabchian.github.io/taxxolio/sitemap.xml
